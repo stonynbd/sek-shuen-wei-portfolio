@@ -1,0 +1,414 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>SEK SHUEN WEI INTRODUCTION PAGE</title>
+    <link rel="stylesheet" href="realstyles.css">
+</head>
+<body>
+    <div class="topbar">
+        <div class="lang">
+            <button class="lang-txt" data-lang="en" onclick="changeLanguage('en')">English</button>
+            <button class="lang-txt" data-lang="bm" onclick="changeLanguage('bm')">Bahasa Malayu</button>
+            <button class="lang-txt" data-lang="cn" onclick="changeLanguage('cn')">中文</button>
+        </div>
+        <div class="environmentparent">
+            <button class="environment" onclick="Environment()">☀️</button>
+        </div>
+    </div>
+    <header>
+        <nav>
+            <div class="navbar has-dropdown">
+                <a href="#" class="navbar-txt" data-i18n="nav1">About Myself ▼</a>
+                <ul class="nav-secondary">
+                    <li><button onclick="goToSection('index.html', 'details')" class="secondary-txt" data-i18n="nav11">Details</button></li>
+                    <li><button onclick="goToSection('index.html', 'education')" class="secondary-txt" data-i18n="nav12">Education</button></li>
+                    <li><button onclick="goToSection('index.html', 'skills')" class="secondary-txt" data-i18n="nav13">Skills</button></li>
+                </ul>
+            </div>
+            <div class="navbar has-dropdown">
+                <a href="#" class="navbar-txt" data-i18n="nav2">Achievements ▼</a>
+                <ul class="nav-secondary">
+                    <li><button onclick="goToSection('achievements.html', 'Primary')" class="secondary-txt" data-i18n="nav21">Primary School</button></li>
+                    <li><button onclick="goToSection('achievements.html', 'Secondary')" class="secondary-txt" data-i18n="nav22">Secondary School</button></li>
+                    <li><button onclick="goToSection('achievements.html', 'Diploma')" class="secondary-txt" data-i18n="nav23">University (Diploma)</button></li>
+                </ul>
+            </div>
+            <div class="navbar has-dropdown">
+                <a href="#" class="navbar-txt" data-i18n="nav3">Experiences ▼</a>
+                <ul class="nav-secondary">
+                    <li><button onclick="scrollToSection('Engineering')" class="secondary-txt" data-i18n="nav31">Engineering Related</button></li>
+                    <li><button onclick="scrollToSection('Leadership')" class="secondary-txt" data-i18n="nav32">Leadership Related</button></li>
+                    <li><button onclick="scrollToSection('Others')" class="secondary-txt" data-i18n="nav33">Others</button></li>
+                </ul>
+            </div>
+            <div class="navbar has-dropdown">
+                <a href="#" class="navbar-txt" data-i18n="nav4">Projects ▼</a>
+                <ul class="nav-secondary">
+                    <li><button onclick="goToSection('projects.html', 'Programming')" class="secondary-txt" data-i18n="nav41">Programming</button></li>
+                    <li><button onclick="goToSection('projects.html', 'Personal')" class="secondary-txt" data-i18n="nav42">Personal</button></li>
+                    <li><button onclick="goToSection('projects.html', 'Diploma')" class="secondary-txt" data-i18n="nav43">Diploma</button></li>
+                </ul>
+            </div>
+        </nav>
+        <div class="slider-container">
+            <div class="slider" id="slider">
+                <div class="slide active">
+                    <img src="exp (1).jpg" alt="Image 1">
+                </div>
+                <div class="slide active">
+                    <img src="exp (2).jpg" alt="Image 2">
+                </div>
+                <div class="slide active">
+                    <img src="exp (3).jpg" alt="Image 3">
+                </div>
+                <div class="slide active">
+                    <img src="exp (4).jpg" alt="Image 4">
+                </div>
+                <div class="slide active">
+                    <img src="exp (5).jpg" alt="Image 5">
+                </div>
+                <div class="slide active">
+                    <img src="exp (6).jpg" alt="Image 6">
+                </div>
+                <div class="slide active">
+                    <img src="exp (7).jpg" alt="Image 7">
+                </div>
+                <div class="slide active">
+                    <img src="exp (8).jpg" alt="Image 8">
+                </div>
+                <div class="slide active">
+                    <img src="exp (9).jpg" alt="Image 9">
+                </div>
+                <div class="slide active">
+                    <img src="exp (10).jpg" alt="Image 10">
+                </div>
+                <div class="slide active">
+                    <img src="exp (11).jpg" alt="Image 11">
+                </div>
+                <div class="slide active">
+                    <img src="exp (12).jpg" alt="Image 12">
+                </div>
+            </div>
+                <button class="prev" onclick="prevSlide()">❮</button>
+                <button class="next" onclick="nextSlide()">❯</button>
+            <div class="dots" id="dots"></div>
+        </div>
+    </header>
+    <main>
+        <section id="Engineering">
+            <h2 class="elevation" data-i18n="Eng">Engineering Related</h2>
+            <div>
+                <h3 class="elevation" data-i18n="ER1">Industrial Visit at Batu Kawan (2023):</h3>
+                <ul>
+                    <li class="elevation" data-i18n="ER1_1">Acquired foundational knowledge in microelectronics manufacturing.</li>
+                </ul>
+                <h3 class="elevation" data-i18n="ER2">Hari TVET Negara 2025 (2025):</h3>
+                <ul>
+                    <li class="elevation" data-i18n="ER2_1">Acquired foundational knowledge in industrial engineering.</li>
+                </ul>
+                <h3 class="elevation" data-i18n="ER3">Personal Engineering Project (2026):</h3>
+                <ul>
+                    <li class="elevation" data-i18n="ER3_1">Gained practical hands-on experience in mechanical and electronic applications.</li>
+                </ul>
+                <h3 class="elevation" data-i18n="ER4">Diploma Project (2026):</h3>
+                <ul>
+                    <li class="elevation" data-i18n="ER4_1">Acquired hands-on experience in mechanical design, structural analysis, and materials science.</li>
+                </ul>
+            </div>
+        </section>
+        <section id="Leadership">
+            <h2 class="elevation" data-i18n="Led">Leadership Related</h2>
+            <div>
+                <h3 class="elevation" data-i18n="LR1">Committee of Test And Training Camp year 2022 (Secondary School, 2022):</h3>
+                <ul>
+                    <li class="elevation" data-i18n="LR1_1">Contributed to the planning and execution of the annual Test and Training Camp for students.</li>
+                </ul>
+                <h3 class="elevation" data-i18n="LR2">Vice President of Boy Scout Troop (Secondary School, 2022-2023):</h3>
+                <ul>
+                    <li class="elevation" data-i18n="LR2_1">Developed leadership, teamwork, and organizational skills.</li>
+                </ul>
+            </div>
+        </section>
+        <section id="Others">
+            <h2 class="elevation" data-i18n="Oth">Others</h2>
+            <div>
+                <h3 class="elevation" data-i18n="OT1">Old is Gold Cafe - Part Time Barista (2024):</h3>
+                <ul>
+                    <li class="elevation" data-i18n="OT1_1">Developed customer service, multitasking, and beverage preparation skills in a fast-paced café environment.</li>
+                </ul>
+                <h3 class="elevation" data-i18n="OT2">Keng's Chicken Rice - Part Time Waiter (2024, 2025):</h3>
+                <ul>
+                    <li class="elevation" data-i18n="OT2_1">Enhanced customer service, communication, and time management skills while working in a high-volume restaurant.</li>
+                </ul>
+                <h3 class="elevation" data-i18n="OT3">Lestari Seni Budaya, 25th Silver Jubilee of UTeM - Member of Event Planner (2025):</h3>
+                <ul>
+                    <li class="elevation" data-i18n="OT3_1">Gained event planning, coordination, and teamwork skills through organizing a large-scale university cultural celebration.</li>
+                </ul>
+                <h3 class="elevation" data-i18n="OT4">"ReTrace" Cultural Night - Member of Event Planner (2026):</h3>
+                <ul>
+                    <li class="elevation" data-i18n="OT4_1">Developed event management, creativity, and organizational skills by planning and executing a university cultural night.</li>
+                </ul>
+            </div>
+        </section>
+    </main>
+    <footer>
+        <p data-i18n="foot">By SEK SHUEN WEI • MARCH 2026</p>
+    </footer>
+    <script>
+        const translations = {
+            en: {
+                nav1:  "About Myself ▼",
+                nav11: "Details",
+                nav12: "Education",
+                nav13: "Skills",
+                nav2:  "Achievements ▼",
+                nav21: "Primary School",
+                nav22: "Secondary School",
+                nav23: "University (Diploma)",
+                nav3:  "Experiences ▼",
+                nav31: "Engineering Related",
+                nav32: "Leadership Related",
+                nav33: "Others",
+                nav4:  "Projects ▼",
+                nav41: "Programming",
+                nav42: "Personal",
+                nav43: "Diploma",
+                Eng: "Engineering Related",
+                Led: "Leadership Related",
+                Oth: "Others",
+                ER1: "Industrial Visit at Batu Kawan (2023)",
+                ER1_1: "Acquired foundational knowledge in microelectronics manufacturing.",
+                ER2: "Hari TVET Negara 2025 (2025)",
+                ER2_1: "Acquired foundational knowledge in industrial engineering.",
+                ER3: "Personal Engineering Project (2026)",
+                ER3_1: "Gained practical hands-on experience in mechanical and electronic applications.",
+                ER4: "Diploma Project (2026)",
+                ER4_1: "Acquired hands-on experience in mechanical design, structural analysis, and materials science.",
+                LR1: "Committee of Test and Training Camp (2022)",
+                LR1_1: "Developed event planning, coordination, and teamwork skills.",
+                LR2: "Vice Chairman of Boy Scout Troop (2022–2023)",
+                LR2_1: "Developed leadership, teamwork, and organizational skills.",
+                OT1: "Old is Gold Cafe - Barista (2024)",
+                OT1_1: "Developed customer service, multitasking, and beverage preparation skills in a fast-paced environment.",
+                OT2: "Keng's Chicken Rice - Part Time Waiter (2024–2025)",
+                OT2_1: "Enhanced customer service, communication, and time management skills in a high-volume restaurant.",
+                OT3: "Lestari Seni Budaya, 25th Silver Jubilee of UTeM - Member of Event Planner (2025)",
+                OT3_1: "Gained event planning, coordination, and teamwork skills in organizing a large-scale cultural celebration.",
+                OT4: "Retrace Cultural Night - Event Planner (2026)",
+                OT4_1: "Developed event management, creativity, and organizational skills through cultural night execution.",                
+                foot:  "By SEK SHUEN WEI • MARCH 2026"
+            },
+            bm: {
+                nav1: "Tentang Diri Saya ▼",
+                nav11: "Butiran",
+                nav12: "Pendidikan",
+                nav13: "Kemahiran",
+                nav2: "Pencapaian ▼",
+                nav21: "Sekolah Rendah",
+                nav22: "Sekolah Menengah",
+                nav23: "Universiti (Diploma)",
+                nav3: "Pengalaman ▼",
+                nav31: "Berkaitan Kejuruteraan",
+                nav32: "Berkaitan Kepimpinan",
+                nav33: "Lain-lain",
+                nav4: "Projek ▼",
+                nav41: "Pengaturcaraan",
+                nav42: "Peribadi",
+                nav43: "Diploma",
+                Eng: "Berkaitan Kejuruteraan",
+                Led: "Berkaitan Kepimpinan",
+                Oth: "Lain-lain",
+                ER1: "Lawatan Industri di Batu Kawan (2023)",
+                ER1_1: "Memperoleh pengetahuan asas dalam pembuatan mikroelektronik.",
+                ER2: "Hari TVET Negara 2025 (2025)",
+                ER2_1: "Memperoleh pengetahuan asas dalam kejuruteraan industri.",
+                ER3: "Projek Kejuruteraan Peribadi (2026)",
+                ER3_1: "Memperoleh pengalaman praktikal dalam aplikasi mekanikal dan elektronik.",
+                ER4: "Projek Diploma (2026)",
+                ER4_1: "Memperoleh pengalaman hands-on dalam reka bentuk mekanikal, analisis struktur, dan sains bahan.",
+                LR1: "Ahli Jawatankuasa Kem Ujian dan Latihan (2022)",
+                LR1_1: "Mengembangkan kemahiran perancangan acara, koordinasi, dan kerja berpasukan.",
+                LR2: "Naib Pengerusi Pasukan Pengakap (2022–2023)",
+                LR2_1: "Mengembangkan kemahiran kepimpinan, kerja berpasukan, dan pengurusan organisasi.",
+                OT1: "Old is Gold Cafe - Barista (2024)",
+                OT1_1: "Mengembangkan kemahiran perkhidmatan pelanggan, multitasking, dan penyediaan minuman.",
+                OT2: "Keng's Chicken Rice - Pembantu Waiter Sambilan (2024–2025)",
+                OT2_1: "Meningkatkan kemahiran perkhidmatan pelanggan, komunikasi, dan pengurusan masa.",
+                OT3: "Lestari Seni Budaya, 25th Silver Jubilee UTeM - Ahli Perancang Acara (2025)",
+                OT3_1: "Memperoleh kemahiran perancangan acara dan kerja berpasukan dalam sambutan jubli perak.",
+                OT4: "Retrace Cultural Night - Ahli Perancang Acara (2026)",
+                OT4_1: "Mengembangkan kemahiran pengurusan acara dan kreativiti melalui malam kebudayaan.",
+                foot:  "Oleh SEK SHUEN WEI • MAC 2026"
+            },
+            cn: {
+                nav1: "关于我 ▼",
+                nav11: "详细信息",
+                nav12: "教育背景",
+                nav13: "技能",
+                nav2: "成就 ▼",
+                nav21: "小学",
+                nav22: "中学",
+                nav23: "大学（大专文凭）",
+                nav3: "经验 ▼",
+                nav31: "工程相关",
+                nav32: "领导相关",
+                nav33: "其他",
+                nav4: "项目 ▼",
+                nav41: "编程",
+                nav42: "个人",
+                nav43: "大专",
+                Eng: "工程相关",
+                Led: "领导相关",
+                Oth: "其他",
+                ER1: "2023年峇都加湾工业区参观",
+                ER1_1: "获得微电子制造基础知识。",
+                ER2: "2025年国家TVET日",
+                ER2_1: "获得工业工程基础知识。",
+                ER3: "2026年个人小型工程项目",
+                ER3_1: "获得机械与电子应用实践动手经验。",
+                ER4: "2026年大专毕业项目",
+                ER4_1: "获得机械设计、结构分析和材料科学实践经验。",
+                LR1: "2022年测试与训练营委员会",
+                LR1_1: "培养活动策划、协调与团队合作能力。",
+                LR2: "2022–2023年童军团副主席",
+                LR2_1: "培养领导力、团队合作与组织能力。",
+                OT1: "Old is Gold Cafe - 兼职咖啡师 (2024)",
+                OT1_1: "在快节奏环境中提升客服、多任务处理和饮料制作技能。",
+                OT2: "Keng's Chicken Rice - 兼职服务员 (2024–2025)",
+                OT2_1: "在高流量餐厅提升客服、沟通和时间管理技能。",
+                OT3: "2025年 UTeM 25周年文化节 - 活动策划组成员",
+                OT3_1: "通过大型文化庆典活动获得策划与团队合作技能。",
+                OT4: "2026年 Retrace 文化之夜 - 活动策划组成员",
+                OT4_1: "通过文化之夜活动培养活动管理、创意与组织能力。",                
+                foot:  "由石蕣维于2026年3月创造"
+            }
+        };
+
+        let currentLang = localStorage.getItem('lang') || 'en';
+
+        function changeLanguage(lang) {
+            if (!translations[lang]) return;
+
+            currentLang = lang;
+            localStorage.setItem('lang', lang);
+            document.documentElement.lang = lang === 'cn' ? 'zh-CN' : lang;
+
+            document.querySelectorAll('[data-i18n]').forEach(el => {
+                const key = el.getAttribute('data-i18n');
+                if (translations[lang][key] !== undefined) {
+                    el.textContent = translations[lang][key];
+                }
+            });
+
+            document.querySelectorAll('.lang-txt').forEach(btn => {
+                btn.classList.toggle('active', btn.dataset.lang === lang);
+            });
+        }
+
+        function scrollToSection(sectionId) {
+            const el = document.getElementById(sectionId);
+            if (el) el.scrollIntoView({ behavior: 'smooth' });
+        }
+
+        function Environment() {
+            const body = document.body;
+            const btn = document.querySelector('.environment');
+            if (body.hasAttribute('data-theme') && body.getAttribute('data-theme') === 'dark') {
+                body.removeAttribute('data-theme');
+                btn.textContent = '☀️';
+            } else {
+                body.setAttribute('data-theme', 'dark');
+                btn.textContent = '🌙';
+            }
+        }
+
+        const elevate = document.querySelectorAll('.elevation');
+        function Elevation() {
+            const triggerBottom = window.innerHeight * 0.85;
+            elevate.forEach(el => {
+                const rect = el.getBoundingClientRect();
+                if (rect.top < triggerBottom) {
+                    el.classList.add('active');
+                }
+            });
+        }
+
+        function goToSection(page, sectionId) {
+            window.location.href = `${page}#${sectionId}`;
+        }
+
+
+        window.addEventListener('scroll', Elevation);
+        window.addEventListener('load', () => {
+            changeLanguage(currentLang);
+            Elevation();
+        });
+
+        let currentSlide = 0;
+        let slideInterval;
+
+        const slides = document.querySelectorAll('.slide');
+        const dotsContainer = document.getElementById('dots');
+
+        // Create dots
+        function createDots() {
+            dotsContainer.innerHTML = '';
+            slides.forEach((_, index) => {
+                const dot = document.createElement('span');
+                dot.classList.add('dot');
+                if (index === 0) dot.classList.add('active');
+                    dot.onclick = () => goToSlide(index);
+                    dotsContainer.appendChild(dot);
+            });
+        }
+
+        function showSlide(index) {
+            slides.forEach(slide => slide.classList.remove('active'));
+            slides[index].classList.add('active');
+
+            document.querySelectorAll('.dot').forEach((dot, i) => {
+                dot.classList.toggle('active', i === index);
+            });
+
+            currentSlide = index;
+        }
+
+        function nextSlide() {
+            let next = currentSlide + 1;
+            if (next >= slides.length) next = 0;
+            showSlide(next);
+        }
+
+        function prevSlide() {
+            let prev = currentSlide - 1;
+            if (prev < 0) prev = slides.length - 1;
+            showSlide(prev);
+        }
+
+        function goToSlide(index) {
+            showSlide(index);
+            resetAutoSlide();
+        }
+
+        function startAutoSlide() {
+            slideInterval = setInterval(() => {
+                nextSlide();
+            }, 4000); // Change image every 4 seconds
+        }
+
+        function resetAutoSlide() {
+            clearInterval(slideInterval);
+            startAutoSlide();
+        }
+
+        createDots();
+        startAutoSlide();
+
+        const sliderContainer = document.querySelector('.slider-container');
+        sliderContainer.addEventListener('mouseenter', () => clearInterval(slideInterval));
+        sliderContainer.addEventListener('mouseleave', startAutoSlide);
+    </script>
+</body>
+</html>

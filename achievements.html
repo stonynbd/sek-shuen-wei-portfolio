@@ -1,0 +1,500 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>SEK SHUEN WEI INTRODUCTION PAGE</title>
+    <link rel="stylesheet" href="realstyles.css">
+</head>
+<body>
+    <div class="topbar">
+        <div class="lang">
+            <button class="lang-txt" data-lang="en" onclick="changeLanguage('en')">English</button>
+            <button class="lang-txt" data-lang="bm" onclick="changeLanguage('bm')">Bahasa Malayu</button>
+            <button class="lang-txt" data-lang="cn" onclick="changeLanguage('cn')">中文</button>
+        </div>
+        <div class="environmentparent">
+            <button class="environment" onclick="Environment()">☀️</button>
+        </div>
+    </div>
+    <header>
+        <nav>
+            <div class="navbar has-dropdown">
+                <a href="#" class="navbar-txt" data-i18n="nav1">About Myself ▼</a>
+                <ul class="nav-secondary">
+                    <li><button onclick="goToSection('index.html', 'details')" class="secondary-txt" data-i18n="nav11">Details</button></li>
+                    <li><button onclick="goToSection('index.html', 'education')" class="secondary-txt" data-i18n="nav12">Education</button></li>
+                    <li><button onclick="goToSection('index.html', 'skills')" class="secondary-txt" data-i18n="nav13">Skills</button></li>
+                </ul>
+            </div>
+            <div class="navbar has-dropdown">
+                <a href="#" class="navbar-txt" data-i18n="nav2">Achievements ▼</a>
+                <ul class="nav-secondary">
+                    <li><button onclick="scrollToSection('Primary')" class="secondary-txt" data-i18n="nav21">Primary School</button></li>
+                    <li><button onclick="scrollToSection('Secondary')" class="secondary-txt" data-i18n="nav22">Secondary School</button></li>
+                    <li><button onclick="scrollToSection('Diploma')" class="secondary-txt" data-i18n="nav23">University (Diploma)</button></li>
+                </ul>
+            </div>
+            <div class="navbar has-dropdown">
+                <a href="#" class="navbar-txt" data-i18n="nav3">Experiences ▼</a>
+                <ul class="nav-secondary">
+                    <li><button onclick="goToSection('experiences.html', 'Engineering')" class="secondary-txt" data-i18n="nav31">Engineering Related</button></li>
+                    <li><button onclick="goToSection('experiences.html', 'Leadership')" class="secondary-txt" data-i18n="nav32">Leadership Related</button></li>
+                    <li><button onclick="goToSection('experiences.html', 'Others')" class="secondary-txt" data-i18n="nav33">Others</button></li>
+                </ul>
+            </div>
+            <div class="navbar has-dropdown">
+                <a href="#" class="navbar-txt" data-i18n="nav4">Projects ▼</a>
+                <ul class="nav-secondary">
+                    <li><button onclick="goToSection('projects.html', 'Programming')" class="secondary-txt" data-i18n="nav41">Programming</button></li>
+                    <li><button onclick="goToSection('projects.html', 'Personal')" class="secondary-txt" data-i18n="nav42">Personal</button></li>
+                    <li><button onclick="goToSection('projects.html', 'Diploma')" class="secondary-txt" data-i18n="nav43">Diploma</button></li>
+                </ul>
+            </div>
+        </nav>
+        <div>
+            <img src="Dekan.jpg" alt="Dekan" height="300" class="profilepic">
+        </div>
+    </header>
+    <main>
+        <section id="Primary">
+            <h2 class="elevation" data-i18n="pri">Primary School (UPSR)</h2>
+            <div class="edu-ach-container">
+                <div>
+                    <ul>
+                        <li class="elevation" data-i18n="psas1">Bahasa Malayu Penulisan</li>
+                        <li class="elevation" data-i18n="psas2">Bahasa Malayu Pemahaman</li>
+                        <li class="elevation" data-i18n="psas3">Mathematics</li>
+                        <li class="elevation" data-i18n="psas4">Science</li>
+                    </ul>
+                </div>
+                <div>
+                    <ul>
+                        <li class="elevation">: A</li>
+                        <li class="elevation">: A</li>
+                        <li class="elevation">: A</li>
+                        <li class="elevation">: A</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+        <section id="Secondary">
+            <h2 class="elevation" data-i18n="sec">Secondary School (SPM)</h2>
+            <div class="edu-ach-container">
+                <div>
+                    <ul>
+                        <li class="elevation" data-i18n="ssas1">English Language</li>
+                        <li class="elevation" data-i18n="ssas2">History</li>
+                        <li class="elevation" data-i18n="ssas3">Mathematics</li>
+                        <li class="elevation" data-i18n="ssas4">Moral</li>
+                        <li class="elevation" data-i18n="ssas5">Physics</li>
+                        <li class="elevation" data-i18n="ssas6">Sciene Computer</li>
+                    </ul>
+                </div>
+                <div>
+                    <ul>
+                        <li class="elevation">: A</li>
+                        <li class="elevation">: A-</li>
+                        <li class="elevation">: A+</li>
+                        <li class="elevation">: A-</li>
+                        <li class="elevation">: A+</li>
+                        <li class="elevation">: A</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+        <section id="Diploma">
+            <h2 class="elevation" data-i18n="dip">University (Diploma)</h2>
+            <h3 class="elevation" data-i18n="sem0">Preliminary Special Semester</h3>
+            <div class="edu-ach-container">
+                <div>
+                    <ul>
+                        <li class="elevation" data-i18n="dipa1">FOUNDATION ENGLISH</li>
+                        <li class="elevation" data-i18n="dipa2">INTEGRITY AND CORRUPTION</li>
+                        <li class="elevation" data-i18n="dipa3">APPRECIATION OF ETHICS AND CIVILIZATION</li>
+                        <li class="elevation" data-i18n="dipa4">GPA</li>
+                    </ul>
+                </div>
+                <div>
+                    <ul>
+                        <li class="elevation">: A</li>
+                        <li class="elevation">: A-</li>
+                        <li class="elevation">: A-</li>
+                        <li class="elevation">: 3.80</li>
+                    </ul>
+                </div>
+            </div>
+            <h3 class="elevation" data-i18n="sem1">Year 1 (Semester 1)</h3>
+            <div class="edu-ach-container">
+                <div>
+                    <ul>
+                        <li class="elevation" data-i18n="dipa5">FUNDAMENTALS OF ENTREPRENEURIAL ACCULTURATION</li>
+                        <li class="elevation" data-i18n="dipa6">ENGINEERING MATHEMATICS</li>
+                        <li class="elevation" data-i18n="dipa7">FUNDAMENTAL PHYSICS</li>
+                        <li class="elevation" data-i18n="dipa8">CHEMISTRY</li>
+                        <li class="elevation" data-i18n="dipa9">MATERIAL SCIENCE</li>
+                        <li class="elevation" data-i18n="dipa10">ELECTRICAL AND ELECTRONIC PRINCIPLES</li>
+                        <li class="elevation" data-i18n="dipa11">GPA</li>
+                    </ul>
+                </div>
+                <div>
+                    <ul>
+                        <li class="elevation">: B+</li>
+                        <li class="elevation">: A</li>
+                        <li class="elevation">: A</li>
+                        <li class="elevation">: A</li>
+                        <li class="elevation">: A-</li>
+                        <li class="elevation">: A</li>
+                        <li class="elevation">: 3.87</li>
+                    </ul>
+                </div>
+            </div>
+            <h3 class="elevation" data-i18n="sem2">Year 1 (Semester 2)</h3>
+            <div class="edu-ach-container">
+                <div>
+                    <ul>
+                        <li class="elevation" data-i18n="dipa12">ENGLISH FOR EFFECTIVE COMMUNICATION</li>
+                        <li class="elevation" data-i18n="dipa13">DIFFERENTIAL EQUATIONS</li>
+                        <li class="elevation" data-i18n="dipa14">MANUFACTURING PROCESS</li>
+                        <li class="elevation" data-i18n="dipa15">STATICS</li>
+                        <li class="elevation" data-i18n="dipa16">TECHNOLOGY AND ENGINEERING WORKSHOP PRACTICE I</li>
+                        <li class="elevation" data-i18n="dipa17">COMPUTER PROGRAMMING</li>
+                        <li class="elevation" data-i18n="dipa18">GPA</li>
+                    </ul>
+                </div>
+                <div>
+                    <ul>
+                        <li class="elevation">: A</li>
+                        <li class="elevation">: A</li>
+                        <li class="elevation">: A</li>
+                        <li class="elevation">: A-</li>
+                        <li class="elevation">: A</li>
+                        <li class="elevation">: A</li>
+                        <li class="elevation">: 3.95</li>
+                    </ul>
+                </div>
+            </div>
+            <h3 class="elevation" data-i18n="sem2_5">Year 1 (Short Semester)</h3>
+            <div class="edu-ach-container">
+                <div>
+                    <ul>
+                        <li class="elevation" data-i18n="dipa19">ENGINEERING GRAPHICS</li>
+                        <li class="elevation" data-i18n="dipa20">TECHNOLOGY AND ENGINEERING WORKSHOP PRACTICE II</li>
+                        <li class="elevation" data-i18n="dipa21">EXPERIMENTAL METHOD</li>
+                        <li class="elevation" data-i18n="dipa22">GPA</li>
+                    </ul>
+                </div>
+                <div>
+                    <ul>
+                        <li class="elevation">: A</li>
+                        <li class="elevation">: A</li>
+                        <li class="elevation">: A-</li>
+                        <li class="elevation">: 3.91</li>
+                    </ul>
+                </div>
+            </div>
+            <h3 class="elevation" data-i18n="sem3">Year 2 (Semester 1)</h3>
+            <div class="edu-ach-container">
+                <div>
+                    <ul>
+                        <li class="elevation" data-i18n="dipa23">STATISTICS</li>
+                        <li class="elevation" data-i18n="dipa24">MECHANICAL DESIGN</li>
+                        <li class="elevation" data-i18n="dipa25">HYDRAULIC AND PNEUMATICS</li>
+                        <li class="elevation" data-i18n="dipa26">ELECTRONIC AND MICROPROCESSOR FUNDAMENTAL</li>
+                        <li class="elevation" data-i18n="dipa27">DYNAMICS</li>
+                        <li class="elevation" data-i18n="dipa28">DIPLOMA PROJECT I</li>
+                        <li class="elevation" data-i18n="dipa29">GPA</li>
+                    </ul>
+                </div>
+                <div>
+                    <ul>
+                        <li class="elevation">: B+</li>
+                        <li class="elevation">: A</li>
+                        <li class="elevation">: A</li>
+                        <li class="elevation">: A</li>
+                        <li class="elevation">: A</li>
+                        <li class="elevation">: A-</li>
+                        <li class="elevation">: 3.84</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="edu-ach-container">
+                <div>
+                    <h3 class="elevation" data-i18n="CGPA1">Current CGPA</h3>
+                </div>
+                <div>
+                    <h3 class="elevation">: 3.88</h3>
+                </div>
+            </div>
+        </section>
+    </main>
+    <footer>
+        <p data-i18n="foot">By SEK SHUEN WEI • MARCH 2026</p>
+    </footer>
+    <script>
+        const translations = {
+            en: {
+                nav1:  "About Myself ▼",
+                nav11: "Details",
+                nav12: "Education",
+                nav13: "Skills",
+                nav2:  "Achievements ▼",
+                nav21: "Primary School",
+                nav22: "Secondary School",
+                nav23: "University (Diploma)",
+                nav3:  "Experiences ▼",
+                nav31: "Engineering Related",
+                nav32: "Leadership Related",
+                nav33: "Others",
+                nav4:  "Projects ▼",
+                nav41: "Programming",
+                nav42: "Personal",
+                nav43: "Diploma",
+                pri: "Primary School (UPSR)",
+                psas1: "Bahasa Malayu Penulisan",
+                psas2: "Bahasa Malayu Pemahaman",
+                psas3: "Mathematics",
+                psas4: "Science",
+                sec: "Secondary School (SPM)",
+                ssas1: "English Language",
+                ssas2: "History",
+                ssas3: "Mathematics",
+                ssas4: "Moral",
+                ssas5: "Physics",
+                ssas6: "Sciene Computer",
+                dip: "University (Diploma)",
+                sem0: "Preliminary Special Semester",
+                sem1: "Year 1 (Semester 1)",
+                sem2: "Year 1 (Semester 2)",
+                sem2_5: "Year 1 (Short Semester)",
+                sem3: "Year 2 (Semester 1)",
+                dipa1: "FOUNDATION ENGLISH",
+                dipa2: "INTEGRITY AND CORRUPTION",
+                dipa3: "APPRECIATION OF ETHICS AND CIVILIZATION",
+                dipa4: "GPA",
+                dipa5: "FUNDAMENTALS OF ENTREPRENEURIAL ACCULTURATION",
+                dipa6: "ENGINEERING MATHEMATICS",
+                dipa7: "FUNDAMENTAL PHYSICS",
+                dipa8: "CHEMISTRY",
+                dipa9: "MATERIAL SCIENCE",
+                dipa10: "ELECTRICAL AND ELECTRONIC PRINCIPLES",
+                dipa11: "GPA",
+                dipa12: "ENGLISH FOR EFFECTIVE COMMUNICATION",
+                dipa13: "DIFFERENTIAL EQUATIONS",
+                dipa14: "MANUFACTURING PROCESS",
+                dipa15: "STATICS",
+                dipa16: "TECHNOLOGY AND ENGINEERING WORKSHOP PRACTICE I",
+                dipa17: "COMPUTER PROGRAMMING",
+                dipa18: "GPA",
+                dipa19: "ENGINEERING GRAPHICS",
+                dipa20: "TECHNOLOGY AND ENGINEERING WORKSHOP PRACTICE II",
+                dipa21: "EXPERIMENTAL METHOD",
+                dipa22: "GPA",
+                dipa23: "STATISTICS",
+                dipa24: "MECHANICAL DESIGN",
+                dipa25: "HYDRAULIC AND PNEUMATICS",
+                dipa26: "ELECTRONIC AND MICROPROCESSOR FUNDAMENTAL",
+                dipa27: "DYNAMICS",
+                dipa28: "DIPLOMA PROJECT I",
+                dipa29: "GPA",
+                CGPA1: "Current CGPA",
+                foot:  "By SEK SHUEN WEI • MARCH 2026"
+            },
+            bm: {
+                nav1: "Tentang Diri Saya ▼",
+                nav11: "Butiran",
+                nav12: "Pendidikan",
+                nav13: "Kemahiran",
+                nav2: "Pencapaian ▼",
+                nav21: "Sekolah Rendah",
+                nav22: "Sekolah Menengah",
+                nav23: "Universiti (Diploma)",
+                nav3: "Pengalaman ▼",
+                nav31: "Berkaitan Kejuruteraan",
+                nav32: "Berkaitan Kepimpinan",
+                nav33: "Lain-lain",
+                nav4: "Projek ▼",
+                nav41: "Pengaturcaraan",
+                nav42: "Peribadi",
+                nav43: "Diploma",
+                pri: "Sekolah Rendah (UPSR)",
+                psas1: "Bahasa Melayu Penulisan",
+                psas2: "Bahasa Melayu Pemahaman",
+                psas3: "Matematik",
+                psas4: "Sains",
+                sec: "Sekolah Menengah (SPM)",
+                ssas1: "Bahasa Inggeris",
+                ssas2: "Sejarah",
+                ssas3: "Matematik",
+                ssas4: "Pendidikan Moral",
+                ssas5: "Fizik",
+                ssas6: "Sains Komputer",
+                dip: "Universiti (Diploma)",
+                sem0: "Semester Khas Awal / Semester Persediaan",
+                sem1: "Tahun 1 (Semester 1)",
+                sem2: "Tahun 1 (Semester 2)",
+                sem2_5: "Tahun 1 (Semester Pendek)",
+                sem3: "Tahun 2 (Semester 1)",
+                dipa1: "BAHASA INGGERIS ASAS",
+                dipa2: "INTEGRITI DAN RASUAH",
+                dipa3: "PENGAJIAN ETika DAN PERADABAN",
+                dipa4: "GPA",
+                dipa5: "ASAS PEMASYARAKATAN KEUSAHAWANAN",
+                dipa6: "MATEMATIK KEJURUTERAAN",
+                dipa7: "FIZIK ASAS",
+                dipa8: "KIMIA",
+                dipa9: "SAINS BAHAN",
+                dipa10: "PRINSIP ELEKTRIKAL DAN ELEKTRONIK",
+                dipa11: "GPA",
+                dipa12: "BAHASA INGGERIS KOMUNIKASI EFEKTIF",
+                dipa13: "PERSAMAAN PEMBEZA",
+                dipa14: "PROSES PEMBUATAN",
+                dipa15: "STATIK",
+                dipa16: "AMALAN BENGKEL TEKNOLOGI DAN KEJURUTERAAN I",
+                dipa17: "PENGATURCARAAN KOMPUTER",
+                dipa18: "GPA",
+                dipa19: "GRAFIK KEJURUTERAAN",
+                dipa20: "AMALAN BENGKEL TEKNOLOGI DAN KEJURUTERAAN II",
+                dipa21: "KAEDAH EKSPERIMEN",
+                dipa22: "GPA",
+                dipa23: "STATISTIK",
+                dipa24: "REKA BENTUK MEKANIKAL",
+                dipa25: "HIDRAULIK DAN PNEUMATIK",
+                dipa26: "ASAS ELEKTRONIK DAN MIKROPROSESOR",
+                dipa27: "DINAMIK",
+                dipa28: "PROJEK DIPLOMA I",
+                dipa29: "GPA",
+                CGPA1: "CGPA Semasa",
+                foot:  "Oleh SEK SHUEN WEI • MAC 2026"
+            },
+            cn: {
+                nav1: "关于我 ▼",
+                nav11: "详细信息",
+                nav12: "教育背景",
+                nav13: "技能",
+                nav2: "成就 ▼",
+                nav21: "小学",
+                nav22: "中学",
+                nav23: "大学（文凭）",
+                nav3: "经验 ▼",
+                nav31: "工程相关",
+                nav32: "领导相关",
+                nav33: "其他",
+                nav4: "项目 ▼",
+                nav41: "编程",
+                nav42: "个人",
+                nav43: "大专",
+                pri: "小学 (UPSR)",
+                psas1: "马来文写作",
+                psas2: "马来文理解",
+                psas3: "数学",
+                psas4: "科学",
+                sec: "中学 (SPM)",
+                ssas1: "英语",
+                ssas2: "历史",
+                ssas3: "数学",
+                ssas4: "道德教育",
+                ssas5: "物理",
+                ssas6: "计算机科学",
+                dip: "大学（大专文凭）",
+                sem0: "预备特别学期",
+                sem1: "一年级（第一学期）",
+                sem2: "一年级（第二学期）",
+                sem2_5: "一年级（短学期）",
+                sem3: "二年级（第一学期）",
+                dipa1: "基础英语",
+                dipa2: "诚信与腐败",
+                dipa3: "伦理与文明",
+                dipa4: "GPA",
+                dipa5: "创业文化基础",
+                dipa6: "工程数学",
+                dipa7: "基础物理",
+                dipa8: "化学",
+                dipa9: "材料科学",
+                dipa10: "电气与电子原理",
+                dipa11: "GPA",
+                dipa12: "有效沟通英语",
+                dipa13: "微分方程",
+                dipa14: "制造工艺",
+                dipa15: "静力学",
+                dipa16: "技术与工程车间实践 I",
+                dipa17: "计算机编程",
+                dipa18: "GPA",
+                dipa19: "工程制图",
+                dipa20: "技术与工程车间实践 II",
+                dipa21: "实验方法",
+                dipa22: "GPA",
+                dipa23: "统计学",
+                dipa24: "机械设计",
+                dipa25: "液压与气动",
+                dipa26: "电子与微处理器基础",
+                dipa27: "动力学",
+                dipa28: "毕业作品 I",
+                dipa29: "GPA",
+                CGPA1: "当前CGPA",
+                foot:  "由石蕣维于2026年3月创造"
+            }
+        };
+
+        let currentLang = localStorage.getItem('lang') || 'en';
+
+        function changeLanguage(lang) {
+            if (!translations[lang]) return;
+
+            currentLang = lang;
+            localStorage.setItem('lang', lang);
+            document.documentElement.lang = lang === 'cn' ? 'zh-CN' : lang;
+
+            document.querySelectorAll('[data-i18n]').forEach(el => {
+                const key = el.getAttribute('data-i18n');
+                if (translations[lang][key] !== undefined) {
+                    el.textContent = translations[lang][key];
+                }
+            });
+
+            document.querySelectorAll('.lang-txt').forEach(btn => {
+                btn.classList.toggle('active', btn.dataset.lang === lang);
+            });
+        }
+
+        function scrollToSection(sectionId) {
+            const el = document.getElementById(sectionId);
+            if (el) el.scrollIntoView({ behavior: 'smooth' });
+        }
+
+        function Environment() {
+            const body = document.body;
+            const btn = document.querySelector('.environment');
+            if (body.hasAttribute('data-theme') && body.getAttribute('data-theme') === 'dark') {
+                body.removeAttribute('data-theme');
+                btn.textContent = '☀️';
+            } else {
+                body.setAttribute('data-theme', 'dark');
+                btn.textContent = '🌙';
+            }
+        }
+
+        const elevate = document.querySelectorAll('.elevation');
+        function Elevation() {
+            const triggerBottom = window.innerHeight * 0.85;
+            elevate.forEach(el => {
+                const rect = el.getBoundingClientRect();
+                if (rect.top < triggerBottom) {
+                    el.classList.add('active');
+                }
+            });
+        }
+
+        function goToSection(page, sectionId) {
+            window.location.href = `${page}#${sectionId}`;
+        }
+
+
+        window.addEventListener('scroll', Elevation);
+        window.addEventListener('load', () => {
+            changeLanguage(currentLang);
+            Elevation();
+        });
+    </script>
+</body>
+</html>

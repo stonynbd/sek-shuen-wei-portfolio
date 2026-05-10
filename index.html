@@ -1,0 +1,358 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>SEK SHUEN WEI INTRODUCTION PAGE</title>
+    <link rel="stylesheet" href="realstyles.css">
+</head>
+<body>
+    <div class="topbar">
+        <div class="lang">
+            <button class="lang-txt" data-lang="en" onclick="changeLanguage('en')">English</button>
+            <button class="lang-txt" data-lang="bm" onclick="changeLanguage('bm')">Bahasa Malayu</button>
+            <button class="lang-txt" data-lang="cn" onclick="changeLanguage('cn')">中文</button>
+        </div>
+        <div class="environmentparent">
+            <button class="environment" onclick="Environment()">☀️</button>
+        </div>
+    </div>
+    <header>
+        <nav>
+            <div class="navbar has-dropdown">
+                <a href="#" class="navbar-txt" data-i18n="nav1">About Myself ▼</a>
+                <ul class="nav-secondary">
+                    <li><button onclick="scrollToSection('details')" class="secondary-txt" data-i18n="nav11">Details</button></li>
+                    <li><button onclick="scrollToSection('education')" class="secondary-txt" data-i18n="nav12">Education</button></li>
+                    <li><button onclick="scrollToSection('skills')" class="secondary-txt" data-i18n="nav13">Skills</button></li>
+                </ul>
+            </div>
+            <div class="navbar has-dropdown">
+                <a href="#" class="navbar-txt" data-i18n="nav2">Achievements ▼</a>
+                <ul class="nav-secondary">
+                    <li><button onclick="goToSection('achievements.html', 'Primary')" class="secondary-txt" data-i18n="nav21">Primary School</button></li>
+                    <li><button onclick="goToSection('achievements.html', 'Secondary')" class="secondary-txt" data-i18n="nav22">Secondary School</button></li>
+                    <li><button onclick="goToSection('achievements.html', 'Diploma')" class="secondary-txt" data-i18n="nav23">University (Diploma)</button></li>
+                </ul>
+            </div>
+            <div class="navbar has-dropdown">
+                <a href="#" class="navbar-txt" data-i18n="nav3">Experiences ▼</a>
+                <ul class="nav-secondary">
+                    <li><button onclick="goToSection('experiences.html', 'Engineering')" class="secondary-txt" data-i18n="nav31">Engineering Related</button></li>
+                    <li><button onclick="goToSection('experiences.html', 'Leadership')" class="secondary-txt" data-i18n="nav32">Leadership Related</button></li>
+                    <li><button onclick="goToSection('experiences.html', 'Others')" class="secondary-txt" data-i18n="nav33">Others</button></li>
+                </ul>
+            </div>
+            <div class="navbar has-dropdown">
+                <a href="#" class="navbar-txt" data-i18n="nav4">Projects ▼</a>
+                <ul class="nav-secondary">
+                    <li><button onclick="goToSection('projects.html', 'Programming')" class="secondary-txt" data-i18n="nav41">Programming</button></li>
+                    <li><button onclick="goToSection('projects.html', 'Personal')" class="secondary-txt" data-i18n="nav42">Personal</button></li>
+                    <li><button onclick="goToSection('projects.html', 'Diploma')" class="secondary-txt" data-i18n="nav43">Diploma</button></li>
+                </ul>
+            </div>
+        </nav>
+        <div class="greetparent">
+            <div>
+                <img src="Profilepic.jpg" alt="Profilepic" height="300" class="profilepic">
+            </div>
+            <div class="greetbox">
+                <ul>
+                    <li class="greettitle" data-i18n="greti">Hi! I'm Sek Shuen Wei</li>
+                    <li class="greetcontext greetcontext-1" data-i18n="gre1">I'm a mechanical engineering diploma year 2</li>
+                    <li class="greetcontext greetcontext-2" data-i18n="gre2">student who is currently studying at UTeM.</li>
+                    <li class="greetcontext greetcontext-3" data-i18n="gre3">Nice to meet you!</li>
+                </ul>
+            </div>
+        </div>
+    </header>
+    <main>
+        <section id="details">
+            <h2 class="elevation" data-i18n="detti">About Me</h2>
+            <p class="elevation" data-i18n="detcon">
+                My name is Sek Shuen Wei, Sek is my family name and it is uncountable. ...
+            </p>
+        </section>
+        <section id="education">
+            <h2 class="elevation" data-i18n="eduti">Education</h2>
+            <div class="edu-container">
+                <div>
+                    <ul>
+                        <li class="elevation" data-i18n="edup1">Primary School</li>
+                        <li class="elevation" data-i18n="edus1">Secondary School</li>
+                        <li class="elevation" data-i18n="eduu1">Pre-University Program</li>
+                    </ul>
+                </div>
+                <div>
+                    <ul>
+                        <li class="elevation" data-i18n="edup2">: SJK(C) Keat Hwa (S)</li>
+                        <li class="elevation" data-i18n="edus2">: SMk St.Michael</li>
+                        <li class="elevation" data-i18n="eduu2">: University Teknikal Malaysia Melaka</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+        <section id="skills">
+            <h2 class="elevation" data-i18n="skiti">Skills</h2>
+            <div class="elevation skill-container">
+                <div class="elevation skill-subcontainer">
+                    <button class="skill-button">
+                        <h3 data-i18n="skia1">Web Development (CSS, HTML, JavaScript)</h3>
+                        <p class="skill-level" data-i18n="skia">Advanced</p>
+                    </button>
+                </div>
+                <div class="elevation skill-subcontainer">
+                    <button class="skill-button">
+                        <h3 data-i18n="skia2">Engineering Graphic (Fusion 360)</h3>
+                        <p class="skill-level" data-i18n="skia">Advanced</p>
+                    </button>
+                </div>
+                <div class="elevation skill-subcontainer">
+                    <button class="skill-button">
+                        <h3 data-i18n="skia3">PLC (Omron)</h3>
+                        <p class="skill-level" data-i18n="skia">Advanced</p>
+                    </button>
+                </div>
+                <div class="elevation skill-subcontainer">
+                    <button class="skill-button">
+                        <h3 data-i18n="skii1">C++</h3>
+                        <p class="skill-level" data-i18n="skii">Intermediate</p>
+                    </button>
+                </div>
+                <div class="elevation skill-subcontainer">
+                    <button class="skill-button">
+                        <h3 data-i18n="skii2">Logic Circuit</h3>
+                        <p class="skill-level" data-i18n="skii">Intermediate</p>
+                    </button>
+                </div>
+                <div class="elevation skill-subcontainer">
+                    <button class="skill-button">
+                        <h3 data-i18n="skii3">Python</h3>
+                        <p class="skill-level" data-i18n="skii">Intermediate</p>
+                    </button>
+                </div>
+                <div class="elevation skill-subcontainer">
+                    <button class="skill-button">
+                        <h3 data-i18n="skib1">Conventional Milling & Lathe</h3>
+                        <p class="skill-level" data-i18n="skib">Beginner</p>
+                    </button>
+                </div>
+                <div class="elevation skill-subcontainer">
+                    <button class="skill-button">
+                        <h3 data-i18n="skib2">MATLAB</h3>
+                        <p class="skill-level" data-i18n="skib">Beginner</p>
+                    </button>
+                </div>
+                <div class="elevation skill-subcontainer">
+                    <button class="skill-button">
+                        <h3 data-i18n="skib3">Welding</h3>
+                        <p class="skill-level" data-i18n="skib">Beginner</p>
+                    </button>
+                </div>
+            </div>
+        </section>
+    </main>
+    <footer>
+        <p data-i18n="foot">By SEK SHUEN WEI • MARCH 2026</p>
+    </footer>
+    <script>
+        const translations = {
+            en: {
+                nav1:  "About Myself ▼",
+                nav11: "Details",
+                nav12: "Education",
+                nav13: "Skills",
+                nav2:  "Achievements ▼",
+                nav21: "Primary School",
+                nav22: "Secondary School",
+                nav23: "University (Diploma)",
+                nav3:  "Experiences ▼",
+                nav31: "Engineering Related",
+                nav32: "Leadership Related",
+                nav33: "Others",
+                nav4:  "Projects ▼",
+                nav41: "Programming",
+                nav42: "Personal",
+                nav43: "Diploma",
+                greti: "Hi! I'm Sek Shuen Wei",
+                gre1:  "I'm a mechanical engineering diploma year 2",
+                gre2:  "student who is currently studying at UTeM.",
+                gre3:  "Nice to meet you!",
+                detti: "About Me",
+                detcon: "My name is Sek Shuen Wei, Sek is my family name and it is uncountable. My hometown is Alor Setar, Kedah. Born 20 years ago, and I'm studying in Malacca right now. I have started to gain interest in science and mathematics since primary school. Which later led me to choose the path to engineering as my pre-university program. Throughout all subjects in mechanical engineering, my strengths are physics and math related subjects.",
+                eduti: "Education",
+                edup1: "Primary School",
+                edup2: ": SJK(C) Keat Hwa (S)",
+                edus1: "Secondary School",
+                edus2: ": SMK St. Michael",
+                eduu1: "Pre-University Program",
+                eduu2: ": University Teknikal Malaysia Melaka",
+                skiti: "Skills",
+                skia:  "Advanced",
+                skia1: "Web Development (CSS, HTML, JavaScript)",
+                skia2: "Engineering Graphic (Fusion360)",
+                skia3: "PLC (Omron)",
+                skii:  "Intermediate",
+                skii1: "C++",
+                skii2: "Logic Circuit",
+                skii3: "Python",
+                skib:  "Beginner",
+                skib1: "Conventional Milling & Lathe",
+                skib2: "MATLAB",
+                skib3: "Welding",
+                foot:  "By SEK SHUEN WEI • MARCH 2026"
+            },
+            bm: {
+                nav1:  "Tentang Diri Saya ▼",
+                nav11: "Butiran",
+                nav12: "Pendidikan",
+                nav13: "Kemahiran",
+                nav2:  "Pencapaian ▼",
+                nav21: "Sekolah Rendah",
+                nav22: "Sekolah Menengah",
+                nav23: "Universiti (Diploma)",
+                nav3:  "Pengalaman ▼",
+                nav31: "Berkaitan Kejuruteraan",
+                nav32: "Berkaitan Kepimpinan",
+                nav33: "Lain-lain",
+                nav4:  "Projek ▼",
+                nav41: "Pengaturcaraan",
+                nav42: "Peribadi",
+                nav43: "Diploma",
+                greti: "Hai! Saya Sek Shuen Wei",
+                gre1:  "Saya pelajar tahun 2 diploma kejuruteraan mekanikal",
+                gre2:  "yang sedang belajar di UTeM.",
+                gre3:  "Selamat bertemu!",
+                detti: "Tentang Saya",
+                detcon: "Nama saya Sek Shuen Wei, Sek adalah nama keluarga saya dan ia tidak boleh dikira (uncountable). Kampung halaman saya adalah Alor Setar, Kedah. Dilahirkan 20 tahun yang lalu, dan kini saya belajar di Melaka. Saya mula berminat dengan sains dan matematik sejak sekolah rendah. Minat ini kemudian membawa saya memilih bidang kejuruteraan untuk program pra-universiti saya. Dalam semua subjek kejuruteraan mekanikal, kekuatan saya adalah subjek berkaitan fizik dan matematik.",
+                eduti: "Pendidikan",
+                edup1: "Sekolah Rendah",
+                edup2: ": SJK(C) Keat Hwa (S)",
+                edus1: "Sekolah Menengah",
+                edus2: ": SMK St. Michael",
+                eduu1: "Program Pra-Universiti",
+                eduu2: ": Universiti Teknikal Malaysia Melaka",
+                skiti: "Kemahiran",
+                skia:  "Mahir",
+                skia1: "Pembangunan Web (CSS, HTML, JavaScript)",
+                skia2: "Grafik Kejuruteraan (Fusion360)",
+                skia3: "PLC (Omron)",
+                skii:  "Sederhana",
+                skii1: "C++",
+                skii2: "Litar Logik",
+                skii3: "Python",
+                skib:  "Pemula",
+                skib1: "Pengilangan & Larik Konvensional",
+                skib2: "MATLAB",
+                skib3: "Kimpalan",
+                foot:  "Oleh SEK SHUEN WEI • MAC 2026"
+            },
+            cn: {
+                nav1:  "关于我 ▼",
+                nav11: "详细信息",
+                nav12: "教育背景",
+                nav13: "技能",
+                nav2:  "成就 ▼",
+                nav21: "小学",
+                nav22: "中学",
+                nav23: "大学（大专文凭）",
+                nav3:  "经验 ▼",
+                nav31: "工程相关",
+                nav32: "领导相关",
+                nav33: "其他",
+                nav4:  "项目 ▼",
+                nav41: "编程",
+                nav42: "个人",
+                nav43: "大专",
+                greti: "嗨！我是石蕣维",
+                gre1:  "我是机械工程文凭二年级学生",
+                gre2:  "目前在UTeM就读。",
+                gre3:  "很高兴认识你！",
+                detti: "关于我",
+                detcon: "我的名字是石蕣维，我姓石，无论何时与你相识我都值。我的家乡是吉打州亚罗士打市。2006出生，现在我在马六甲求学。从小学开始，我就对科学和数学产生兴趣。这后来让我选择了工程科系作为我的预科课程。在机械工程的所有科目中，我的强项是物理和数学相关科目。",
+                eduti: "教育背景",
+                edup1: "小学",
+                edup2: "：SJK(C) Keat Hwa (S)",
+                edus1: "中学",
+                edus2: "：SMK St. Michael",
+                eduu1: "预科课程",
+                eduu2: "：马来西亚马六甲技术大学（UTeM）",
+                skiti: "技能",
+                skia:  "高级",
+                skia1: "网页开发 (CSS, HTML, JavaScript)",
+                skia2: "工程制图 (Fusion360)",
+                skia3: "PLC (Omron)",
+                skii:  "中级",
+                skii1: "C++",
+                skii2: "逻辑电路",
+                skii3: "Python",
+                skib:  "初级",
+                skib1: "传统铣床与车床",
+                skib2: "MATLAB",
+                skib3: "焊接",
+                foot:  "由石蕣维于2026年3月创造"
+            }
+        };
+
+        let currentLang = localStorage.getItem('lang') || 'en';
+
+        function changeLanguage(lang) {
+            if (!translations[lang]) return;
+
+            currentLang = lang;
+            localStorage.setItem('lang', lang);
+            document.documentElement.lang = lang === 'cn' ? 'zh-CN' : lang;
+
+            document.querySelectorAll('[data-i18n]').forEach(el => {
+                const key = el.getAttribute('data-i18n');
+                if (translations[lang][key] !== undefined) {
+                    el.textContent = translations[lang][key];
+                }
+            });
+
+            document.querySelectorAll('.lang-txt').forEach(btn => {
+                btn.classList.toggle('active', btn.dataset.lang === lang);
+            });
+        }
+
+        function scrollToSection(sectionId) {
+            const el = document.getElementById(sectionId);
+            if (el) el.scrollIntoView({ behavior: 'smooth' });
+        }
+
+        function Environment() {
+            const body = document.body;
+            const btn = document.querySelector('.environment');
+            if (body.hasAttribute('data-theme') && body.getAttribute('data-theme') === 'dark') {
+                body.removeAttribute('data-theme');
+                btn.textContent = '☀️';
+            } else {
+                body.setAttribute('data-theme', 'dark');
+                btn.textContent = '🌙';
+            }
+        }
+
+        const elevate = document.querySelectorAll('.elevation');
+
+        function Elevation() {
+            const triggerBottom = window.innerHeight * 0.85;
+            elevate.forEach(el => {
+                const rect = el.getBoundingClientRect();
+                if (rect.top < triggerBottom) {
+                    el.classList.add('active');
+                }
+            });
+        }
+
+        function goToSection(page, sectionId) {
+            window.location.href = `${page}#${sectionId}`;
+        }
+
+        window.addEventListener('scroll', Elevation);
+        window.addEventListener('load', () => {
+            changeLanguage(currentLang);
+            Elevation();
+        });
+    </script>
+</body>
+</html>
